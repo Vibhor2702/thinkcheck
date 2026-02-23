@@ -1,0 +1,24 @@
+{
+  "run_id": "run_20260223_185609",
+  "model_name": "google/gemma-2b-it",
+  "dataset_size": 1274,
+  "device": "cpu",
+  "timestamp": "2026-02-23T18:56:09.427321+00:00",
+  "config_snapshot": {
+    "model_name": "google/gemma-2b-it",
+    "max_length": 1024,
+    "batch_size": 4,
+    "learning_rate": 2e-05,
+    "epochs": 1,
+    "gradient_accumulation_steps": 2,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "train_data_path": "data/train_1.jsonl",
+    "test_data_path": "data/test_1.jsonl",
+    "output_dir": "outputs",
+    "run_id": "run_20260223_185609",
+    "device": "cpu",
+    "dataset_size": 1274
+  }
+}

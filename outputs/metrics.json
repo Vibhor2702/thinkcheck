@@ -1,0 +1,6 @@
+{
+  "total_samples": 20,
+  "xml_valid_pct": 90.0,
+  "missing_thinking_pct": 5.0,
+  "missing_answer_pct": 5.0
+}

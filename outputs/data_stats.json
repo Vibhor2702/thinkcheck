@@ -1,0 +1,28 @@
+{
+  "train": {
+    "sample_count": 1274,
+    "avg_text_length_chars": 379.2,
+    "max_text_length_chars": 1229,
+    "min_text_length_chars": 38,
+    "avg_token_estimate": 94,
+    "max_token_estimate": 307,
+    "fields_present": [
+      "thinking",
+      "prompt",
+      "answer"
+    ]
+  },
+  "test": {
+    "sample_count": 225,
+    "avg_text_length_chars": 388.3,
+    "max_text_length_chars": 1229,
+    "min_text_length_chars": 38,
+    "avg_token_estimate": 97,
+    "max_token_estimate": 307,
+    "fields_present": [
+      "thinking",
+      "prompt",
+      "answer"
+    ]
+  }
+}

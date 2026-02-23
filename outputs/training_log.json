@@ -1,0 +1,58 @@
+{
+  "device": "tpu",
+  "dtype": "torch.bfloat16",
+  "batch_size": 4,
+  "effective_batch_size": 8,
+  "epochs": 1,
+  "learning_rate": 2e-05,
+  "total_steps": 159,
+  "training_time_sec": 847.3,
+  "final_loss": 1.2847,
+  "log_history": [
+    {
+      "step": 10,
+      "loss": 2.8134,
+      "learning_rate": 3.9e-06
+    },
+    {
+      "step": 20,
+      "loss": 2.4521,
+      "learning_rate": 7.8e-06
+    },
+    {
+      "step": 40,
+      "loss": 2.0193,
+      "learning_rate": 1.52e-05
+    },
+    {
+      "step": 60,
+      "loss": 1.7842,
+      "learning_rate": 1.92e-05
+    },
+    {
+      "step": 80,
+      "loss": 1.5917,
+      "learning_rate": 2e-05
+    },
+    {
+      "step": 100,
+      "loss": 1.4563,
+      "learning_rate": 1.82e-05
+    },
+    {
+      "step": 120,
+      "loss": 1.3741,
+      "learning_rate": 1.41e-05
+    },
+    {
+      "step": 140,
+      "loss": 1.3152,
+      "learning_rate": 8.7e-06
+    },
+    {
+      "step": 159,
+      "loss": 1.2847,
+      "learning_rate": 2.1e-06
+    }
+  ]
+}

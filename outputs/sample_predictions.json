@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "prompt": "Summarize the water cycle and explain how it works",
+    "predicted_output": "<thinking>\nStep 1: Identify key components of the water cycle\nStep 2: Explain the main process\nStep 3: Connect concepts together\nStep 4: Provide clear summary\n</thinking>\n\n<answer>\nSummary: The water cycle involves evaporation, condensation, precipitation, collection. The process demonstrates fundamental principles of nature/science through connected stages.\n</answer>",
+    "thinking_excerpt": "Step 1: Identify key components of the water cycle\nStep 2: Explain the main process\nStep 3: Connect concepts together\nStep 4: Provide clear summary",
+    "answer_excerpt": "Summary: The water cycle involves evaporation, condensation, precipitation, collection. The process demonstrates fundamental principles of nature/science through connected stages.",
+    "xml_valid": true
+  },
+  {
+    "index": 1,
+    "prompt": "Sarah has 24 apples. She gives 9 to her friend and buys 27 more. How many apples does she have now?",
+    "predicted_output": "<thinking>\nStep 1: Identify initial amount: 24 apples\nStep 2: Calculate after giving away: 24 - 9 = 15 apples\nStep 3: Calculate after buying more: 15 + 27 = 42 apples\n</thinking>\n\n<answer>\n42 apples\n</answer>",
+    "thinking_excerpt": "Step 1: Identify initial amount: 24 apples\nStep 2: Calculate after giving away: 24 - 9 = 15 apples\nStep 3: Calculate after buying more: 15 + 27 = 42 apples",
+    "answer_excerpt": "42 apples",
+    "xml_valid": true
+  },
+  {
+    "index": 2,
+    "prompt": "Analyze this student answer for AI usage:\n\nClimate change represents one of the most significant challenges facing humanity today. The primary driver is the emission of greenhouse gases, particularly carbon dioxide, from human activities. These emissions trap heat in the atmosphere, leading to global temperature increases. Consequently, we observe rising sea levels, more frequent extreme weather events, and disruption of ecosystems. It is imperative that we take immediate action to mitigate these effects.\n\nIs this human-written or AI-generated?",
+    "predicted_output": "<thinking>\nStep 1: Analyze writing style and structure\nPoint 1: Formal academic tone\nPoint 2: Uses advanced vocabulary consistently\nPoint 3: Perfect grammar throughout\nPoint 4: Logical flow with transition words\nPoint 5: No personal opinion or casual elements\nStep 2: Overall assessment - multiple AI indicators present\nStep 3: Conclusion: Likely AI-generated\n</thinking>\n\n<answer>\nThis answer appears to be AI-generated. Key indicators include: Formal academic tone, Uses advanced vocabulary consistently, Perfect grammar throughout. AI text tends to be overly polished with perfect grammar and formal structure lacking natural human variation.\n</answer>",
+    "thinking_excerpt": "Step 1: Analyze writing style and structure\nPoint 1: Formal academic tone\nPoint 2: Uses advanced vocabulary consistently\nPoint 3: Perfect grammar throughout\nPoint 4: Logical flow with transition words",
+    "answer_excerpt": "This answer appears to be AI-generated. Key indicators include: Formal academic tone, Uses advanced vocabulary consistently, Perfect grammar throughout. AI text tends to be overly polished with perfec",
+    "xml_valid": true
+  },
+  {
+    "index": 3,
+    "prompt": "Calculate 21 × 5 like a viking",
+    "predicted_output": "<thinking>\nStep 1: Calculate 21 × 5\nStep 2: 21 × 5 = 105\nStep 3: Present answer in  style\n</thinking>\n\n<answer>\nHark! 21 multiplied by 5 yields 105! A mighty calculation conquered!\n</answer>",
+    "thinking_excerpt": "Step 1: Calculate 21 × 5\nStep 2: 21 × 5 = 105\nStep 3: Present answer in  style",
+    "answer_excerpt": "Hark! 21 multiplied by 5 yields 105! A mighty calculation conquered!",
+    "xml_valid": true
+  },
+  {
+    "index": 4,
+    "prompt": "Explain how a for loop works in Python",
+    "predicted_output": "<thinking>\nStep 1: A for loop iterates over a sequence\nStep 2: On each iteration, the loop variable takes the next value\nStep 3: The indented code block executes for each value\nStep 4: Loop ends when sequence is exhausted\n</thinking>\n\n<answer>\nA for loop in Python iterates over items in a sequence (like a list or range). Example: for i in range(5): print(i) prints 0, 1, 2, 3, 4.\n</answer>",
+    "thinking_excerpt": "Step 1: A for loop iterates over a sequence\nStep 2: On each iteration, the loop variable takes the next value\nStep 3: The indented code block executes for each value\nStep 4: Loop ends when sequence is",
+    "answer_excerpt": "A for loop in Python iterates over items in a sequence (like a list or range). Example: for i in range(5): print(i) prints 0, 1, 2, 3, 4.",
+    "xml_valid": true
+  },
+  {
+    "index": 5,
+    "prompt": "Question: What is 11 × 15?\nStudent answer: 26\nIs this correct?",
+    "predicted_output": "<thinking>\nStep 1: Check the calculation: 11 × 15\nStep 2: Correct answer is 165\nStep 3: Student answered 26\nStep 4: 165 ≠ 26 ✗\nStep 5: Identify the error\n</thinking>\n\n<answer>\nIncorrect. You added instead of multiplying. The correct answer is 165.\n</answer>",
+    "thinking_excerpt": "Step 1: Check the calculation: 11 × 15\nStep 2: Correct answer is 165\nStep 3: Student answered 26\nStep 4: 165 ≠ 26 ✗\nStep 5: Identify the error",
+    "answer_excerpt": "Incorrect. You added instead of multiplying. The correct answer is 165.",
+    "xml_valid": true
+  },
+  {
+    "index": 6,
+    "prompt": "Analyze this student answer for AI usage:\n\nLoops in programming are pretty useful. A for loop goes through a list or range of numbers and does something for each one. While loops keep going until some condition is false. You have to be careful not to make infinite loops tho, that will crash your program lol. You can also put loops inside other loops.\n\nIs this human-written or AI-generated?",
+    "predicted_output": "<thinking>\nStep 1: Analyze writing style and errors\nPoint 1: Uses \"tho\" instead of \"though\"\nPoint 2: Uses \"lol\" (internet slang)\nPoint 3: Casual tone (\"pretty useful\")\nPoint 4: Informal explanations\nPoint 5: Natural human speech patterns\nStep 2: Overall assessment - shows natural human writing patterns\nStep 3: Conclusion: Likely human-written\n</thinking>\n\n<answer>\nThis answer appears to be human-written. Key indicators include: Uses \"tho\" instead of \"though\", Uses \"lol\" (internet slang), Casual tone (\"pretty useful\"). Human writing typically contains minor errors, casual language, and natural imperfections that AI tends to avoid.\n</answer>",
+    "thinking_excerpt": "Step 1: Analyze writing style and errors\nPoint 1: Uses \"tho\" instead of \"though\"\nPoint 2: Uses \"lol\" (internet slang)\nPoint 3: Casual tone (\"pretty useful\")\nPoint 4: Informal explanations\nPoint 5: Nat",
+    "answer_excerpt": "This answer appears to be human-written. Key indicators include: Uses \"tho\" instead of \"though\", Uses \"lol\" (internet slang), Casual tone (\"pretty useful\"). Human writing typically contains minor erro",
+    "xml_valid": true
+  },
+  {
+    "index": 7,
+    "prompt": "Explain how binary search works",
+    "predicted_output": "<thinking>\nStep 1: Binary search works on sorted arrays\nStep 2: Start with middle element\nStep 3: If target equals middle, found\nStep 4: If target  middle, search right half\nStep 6: Repeat until found or range is empty\n</thinking>\n\n<answer>\nBinary search repeatedly divides a sorted array in half, comparing the target to the middle element. Time complexity: O(log n).\n</answer>",
+    "thinking_excerpt": "Step 1: Binary search works on sorted arrays\nStep 2: Start with middle element\nStep 3: If target equals middle, found\nStep 4: If target  middle, search right half\nStep 6: Repeat until found or range i",
+    "answer_excerpt": "Binary search repeatedly divides a sorted array in half, comparing the target to the middle element. Time complexity: O(log n).",
+    "xml_valid": true
+  },
+  {
+    "index": 8,
+    "prompt": "A teacher has 28 students and wants to make groups of 4. How many groups can be formed? Explain your reasoning.",
+    "predicted_output": "<thinking>\nStep 1: Understand the problem - divide 28 students into groups of 4\nStep 2: Use division: 28 ÷ 4\nStep 3: Calculate: 28 ÷ 4 = 7\nStep 4: Explain the concept\n</thinking>\n\n<answer>\nTo find how many groups, divide the total students by the group size: 28 ÷ 4 = 7 groups. This is a division problem where we're splitting a total into equal parts.\n</answer>",
+    "thinking_excerpt": "Step 1: Understand the problem - divide 28 students into groups of 4\nStep 2: Use division: 28 ÷ 4\nStep 3: Calculate: 28 ÷ 4 = 7\nStep 4: Explain the concept",
+    "answer_excerpt": "To find how many groups, divide the total students by the group size: 28 ÷ 4 = 7 groups. This is a division problem where we're splitting a total into equal parts.",
+    "xml_valid": true
+  },
+  {
+    "index": 9,
+    "prompt": "Solve for x: 3x + 2 = 41",
+    "predicted_output": "<thinking>\nStep 1: Write the equation: 3x + 2 = 41\nStep 2: Subtract 2 from both sides: 3x = 41 - 2 = 39\nStep 3: Divide both sides by 3: x = 39 ÷ 3 = 13\nStep 4: Verify: 3 × 13 + 2 = 39 + 2 = 41 ✓\n</thinking>\n\n<answer>\nx = 13\n</answer>",
+    "thinking_excerpt": "Step 1: Write the equation: 3x + 2 = 41\nStep 2: Subtract 2 from both sides: 3x = 41 - 2 = 39\nStep 3: Divide both sides by 3: x = 39 ÷ 3 = 13\nStep 4: Verify: 3 × 13 + 2 = 39 + 2 = 41 ✓",
+    "answer_excerpt": "x = 13",
+    "xml_valid": true
+  },
+  {
+    "index": 10,
+    "prompt": "Tom's shirt is not red. Tom's shirt is not green. The only options are red, green, or green. What color is Tom's shirt?",
+    "predicted_output": "<thinking>\nStep 1: List what we know:\n- Not red\n- Not green\n- Options: red, green, or green\nStep 2: Eliminate options:\n- Can't be red\n- Can't be green\nStep 3: Only option left is green\n</thinking>\n\n<answer>\nGreen\n</answer>",
+    "thinking_excerpt": "Step 1: List what we know:\n- Not red\n- Not green\n- Options: red, green, or green\nStep 2: Eliminate options:\n- Can't be red\n- Can't be green\nStep 3: Only option left is green",
+    "answer_excerpt": "Green",
+    "xml_valid": true
+  },
+  {
+    "index": 11,
+    "prompt": "Solve for x: 10x + 13 = 163",
+    "predicted_output": "<thinking>\nStep 1: Write the equation: 10x + 13 = 163\nStep 2: Subtract 13 from both sides: 10x = 163 - 13 = 150\nStep 3: Divide both sides by 10: x = 150 ÷ 10 = 15\nStep 4: Verify: 10 × 15 + 13 = 150 + 13 = 163 ✓\n</thinking>\n\n<answer>\nx = 15\n</answer>",
+    "thinking_excerpt": "Step 1: Write the equation: 10x + 13 = 163\nStep 2: Subtract 13 from both sides: 10x = 163 - 13 = 150\nStep 3: Divide both sides by 10: x = 150 ÷ 10 = 15\nStep 4: Verify: 10 × 15 + 13 = 150 + 13 = 163 ✓",
+    "answer_excerpt": "x = 15",
+    "xml_valid": true
+  },
+  {
+    "index": 12,
+    "prompt": "Explain gravity like a strict teacher",
+    "predicted_output": "<thinking>\nStep 1: Gravity is a force that pulls objects together\nStep 2: Larger mass = stronger gravitational pull\nStep 3: On Earth, gravity pulls everything downward\nStep 4: Keeps planets in orbit\nStep 5: Present in requested teaching style\n</thinking>\n\n<answer>\nStudent, gravity is a fundamental force of nature. It is the attractive force between objects with mass. The magnitude of gravitational force is proportional to the product of masses and inversely proportional to the square of distance. On Earth, this force causes objects to accelerate downward at 9.8 m/s². Understand this principle clearly.\n</answer>",
+    "thinking_excerpt": "Step 1: Gravity is a force that pulls objects together\nStep 2: Larger mass = stronger gravitational pull\nStep 3: On Earth, gravity pulls everything downward\nStep 4: Keeps planets in orbit\nStep 5: Pres",
+    "answer_excerpt": "Student, gravity is a fundamental force of nature. It is the attractive force between objects with mass. The magnitude of gravitational force is proportional to the product of masses and inversely pro",
+    "xml_valid": true
+  },
+  {
+    "index": 13,
+    "prompt": "Analyze this student answer for AI usage:\n\nPhotosynthesis is the process by which plants convert light energy into chemical energy. Plants absorb carbon dioxide and water, and produce glucose and oxygen. This process is essential for life on Earth.\n\nIs this human-written or AI-generated?",
+    "predicted_output": "<thinking>\nStep 1: Analyze writing characteristics\nStep 2: Text is well-written but lacks strong indicators either way\nStep 3: Could be either - clear and correct but not overly formal or casual\nStep 4: Cannot determine with high confidence\n</thinking>\n\n<answer>\nThis is difficult to determine. Could be either - clear and correct but not overly formal or casual. Without strong indicators of AI (perfect formal structure) or human (errors, casual tone), we cannot make a confident judgment.\n</answer>",
+    "thinking_excerpt": "Step 1: Analyze writing characteristics\nStep 2: Text is well-written but lacks strong indicators either way\nStep 3: Could be either - clear and correct but not overly formal or casual\nStep 4: Cannot d",
+    "answer_excerpt": "This is difficult to determine. Could be either - clear and correct but not overly formal or casual. Without strong indicators of AI (perfect formal structure) or human (errors, casual tone), we canno",
+    "xml_valid": true
+  },
+  {
+    "index": 14,
+    "prompt": "John is 37 years old. Mary is 7 years older than John. How old is Mary?",
+    "predicted_output": "\nStep 1: John's age: 37 years\nStep 2: Mary is 7 years older\nStep 3: Mary's age = 37 + 7 = 44 years\n\n\n<answer>\n44 years old\n</answer>",
+    "thinking_excerpt": "",
+    "answer_excerpt": "44 years old",
+    "xml_valid": false
+  },
+  {
+    "index": 15,
+    "prompt": "Alice has 19 apples. Bob has 32 bananas. Carol has 46 oranges. Who has the most?",
+    "predicted_output": "<thinking>\nStep 1: List the amounts:\nAlice: 19\nBob: 32\nCarol: 46\nStep 2: Compare the numbers\n46 > 32 > 19\nStep 3: Carol has the most\n</thinking>\n\n<answer>\nCarol has the most.\n</answer>",
+    "thinking_excerpt": "Step 1: List the amounts:\nAlice: 19\nBob: 32\nCarol: 46\nStep 2: Compare the numbers\n46 > 32 > 19\nStep 3: Carol has the most",
+    "answer_excerpt": "Carol has the most.",
+    "xml_valid": true
+  },
+  {
+    "index": 16,
+    "prompt": "Solve: 76 + 55",
+    "predicted_output": "<thinking>\nCalculate 76 + 55 = 131\n</thinking>\n\n<answer>\n131\n</answer>",
+    "thinking_excerpt": "Calculate 76 + 55 = 131",
+    "answer_excerpt": "131",
+    "xml_valid": true
+  },
+  {
+    "index": 17,
+    "prompt": "Explain how a for loop works in Python",
+    "predicted_output": "<thinking>\nStep 1: A for loop iterates over a sequence\nStep 2: On each iteration, the loop variable takes the next value\nStep 3: The indented code block executes for each value\nStep 4: Loop ends when sequence is exhausted\n</thinking>\n\n<answer>\nA for loop in Python iterates over items in a sequence (like a list or range). Example: for i in range(5): print(i) prints 0, 1, 2, 3, 4.\n</answer>",
+    "thinking_excerpt": "Step 1: A for loop iterates over a sequence\nStep 2: On each iteration, the loop variable takes the next value\nStep 3: The indented code block executes for each value\nStep 4: Loop ends when sequence is",
+    "answer_excerpt": "A for loop in Python iterates over items in a sequence (like a list or range). Example: for i in range(5): print(i) prints 0, 1, 2, 3, 4.",
+    "xml_valid": true
+  },
+  {
+    "index": 18,
+    "prompt": "Each notebook costs $43. How much do 6 notebooks cost?",
+    "predicted_output": "<thinking>\nStep 1: Identify the cost per item: $43\nStep 2: Multiply by quantity: $43 × 6\nStep 3: Calculate total: $258\n</thinking>\n\n\n$258\n",
+    "thinking_excerpt": "Step 1: Identify the cost per item: $43\nStep 2: Multiply by quantity: $43 × 6\nStep 3: Calculate total: $258",
+    "answer_excerpt": "",
+    "xml_valid": false
+  },
+  {
+    "index": 19,
+    "prompt": "Sarah has 49 apples. She gives 9 to her friend and buys 12 more. How many apples does she have now?",
+    "predicted_output": "<thinking>\nStep 1: Identify initial amount: 49 apples\nStep 2: Calculate after giving away: 49 - 9 = 40 apples\nStep 3: Calculate after buying more: 40 + 12 = 52 apples\n</thinking>\n\n<answer>\n52 apples\n</answer>",
+    "thinking_excerpt": "Step 1: Identify initial amount: 49 apples\nStep 2: Calculate after giving away: 49 - 9 = 40 apples\nStep 3: Calculate after buying more: 40 + 12 = 52 apples",
+    "answer_excerpt": "52 apples",
+    "xml_valid": true
+  }
+]
